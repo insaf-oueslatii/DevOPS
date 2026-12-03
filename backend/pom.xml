@@ -117,9 +117,8 @@
             </plugin>
         </plugins>
     </build>
-         <properties>
+<properties>
     <java.version>17</java.version>
-
     <sonar.host.url>http://192.168.33.10:9000</sonar.host.url>
     <sonar.projectKey>DevOPS</sonar.projectKey>
 </properties>
